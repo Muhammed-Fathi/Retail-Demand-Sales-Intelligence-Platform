@@ -14,7 +14,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe main.py --output-dir outputs
 ```
 
-The test temp directory is dedicated to pytest and may be replaced by pytest. Use an isolated path if running concurrent tests. The core pins were verified on Windows with Python 3.11.9; the new entry point still needs its local acceptance run. Do not use a model artifact from an untrusted source.
+The test temp directory is dedicated to pytest and may be replaced by pytest. Use an isolated path if running concurrent tests. The core pins were verified on Windows with Python 3.11.9; CLI help, data, analytics and prediction stages passed on the integrated Windows environment; CLI train/all dispatch was not separately exercised (training itself passed in the full pipeline and notebook 05). Do not use a model artifact from an untrusted source.
 
 ### Run individual stages
 
@@ -55,10 +55,14 @@ The reference winner was HistGradientBoosting (fastest fit within 5% relative RM
 
 ## Notebooks
 
-Install optional notebook tools with `python -m pip install -r requirements-notebooks.txt` inside the virtual environment. Launch Jupyter from the repository root and run the notebooks in numeric order, with the notebook working directory set to `notebooks/`. Use a disposable clone or copy: notebook 02 writes processed data, notebook 03 writes reports, and notebook 05 runs training and writes model/metrics artifacts. Notebook verification on the integrated Windows environment is pending.
+Install optional notebook tools with `python -m pip install -r requirements-notebooks.txt` inside the virtual environment. Launch Jupyter from the repository root and run the notebooks in numeric order, with the notebook working directory set to `notebooks/`. Use a disposable clone or copy: notebook 02 writes processed data, notebook 03 writes reports, and notebook 05 runs training and writes model/metrics artifacts. All five notebooks (108 code cells) executed successfully in an isolated Windows worktree.
 
 ## Detailed reports
 
 [A1 Data Engineering](reports/A1_data_engineering.md) · [A2 Business Analytics](reports/A2_business_analytics.md) · [A3 Machine Learning](reports/A3_machine_learning.md)
 
-The official dashboard, final presentation and final main-branch acceptance are separate delivery steps.
+See [final business report](reports/FINAL_BUSINESS_REPORT.md), [criteria matrix](CRITERIA_MATRIX.md) and [final preparation evidence](reports/CENTRAL_FINAL_PREPARATION.md). The official team dashboard, presentation, infographic and final main-branch acceptance are separate delivery steps.
+
+## Dataset access
+
+Source: [Kaggle Rossmann Store Sales](https://www.kaggle.com/competitions/rossmann-store-sales/data). Obtain the four CSV files from the original competition after accepting applicable rules; put them in `data/raw/`. Kaggle lists the data license as subject to competition rules. Public redistribution permission has not been established; keep the repository access restricted and confirm permitted sharing with the team before distribution. Do not assume that existing tracked CSVs confer redistribution rights.
