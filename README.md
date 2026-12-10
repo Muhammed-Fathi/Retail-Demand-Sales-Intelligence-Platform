@@ -61,7 +61,7 @@ Install optional notebook tools with `python -m pip install -r requirements-note
 
 [A1 Data Engineering](reports/A1_data_engineering.md) · [A2 Business Analytics](reports/A2_business_analytics.md) · [A3 Machine Learning](reports/A3_machine_learning.md)
 
-See [final business report](reports/FINAL_BUSINESS_REPORT.md), [criteria matrix](CRITERIA_MATRIX.md) and [final preparation evidence](reports/CENTRAL_FINAL_PREPARATION.md). The official team dashboard, presentation, infographic and final main-branch acceptance are separate delivery steps.
+See [final business report](reports/FINAL_BUSINESS_REPORT.md), [criteria matrix](CRITERIA_MATRIX.md) and [final preparation evidence](reports/CENTRAL_FINAL_PREPARATION.md). The official team dashboard remains separate. Final report, presentation and infographic files have been prepared for publication under `delivery/`; see `delivery/README.md` after the final delivery commit. Automated verification evidence is retained under `delivery/evidence/`. Final branch publication is checked separately against the remote Git tree.
 
 ## Dataset access
 

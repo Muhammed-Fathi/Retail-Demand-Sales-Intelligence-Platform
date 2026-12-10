@@ -33,7 +33,7 @@ Additional SQL criteria: three relational tables with PK/FK constraints, 18 anal
 | Reproducibility | PASS for tested workflow | Python 3.11.9 Windows x64, core pins, seed 42, 28 tests, all five notebooks; CLI train/all dispatch not separately tested |
 | Maintainability | PASS for core | Modular src, tests, docs, schema, notebooks; no API required |
 | Reliability | PASS for tested cases | Duplicate/key/history/horizon checks, DB integrity, zero rule, model reload and tests |
-| Documentation | PARTIAL | Planning documentation, A1–A3 reports, README, business report and this matrix; presentation and infographic pending |
+| Documentation | PARTIAL | Planning documentation, A1–A3 reports, README, business report and this matrix; presentation and infographic prepared, binary publication pending |
 | Compatibility | PASS for tested environment | Windows x64 Python 3.11.9; no blanket platform claims |
 
 ## Delivery gates
@@ -42,8 +42,8 @@ Additional SQL criteria: three relational tables with PK/FK constraints, 18 anal
 - G2 model improvement: PASS on development validation, not official test.
 - G3 official team interactive dashboard: TEAM; independent local-only test dashboard passed 9/9 pages, not published.
 - G4 reproducible GitHub workflow: PASS for tested scope on central/integration; final main publication pending.
-- G5 final testing/report/presentation/16:9 infographic: PARTIAL; core tests and final report complete, presentation/infographic and official submission not evidenced.
+- G5 final testing/report/presentation/16:9 infographic: PARTIAL; core tests, final report, presentation and infographic prepared; binary publication and official submission not yet evidenced.
 - Documented planned deadline December 4, 2026 has passed. Verification occurred December 10–11, 2026; no claim of on-time official submission.
 - Dataset access: verify applicable competition rules and sharing permission before distributing restricted source/derived data. Maintain private access; no history rewrite or public visibility change is authorized.
 
-Overall: core engineering acceptance supported. Complete final presentation/infographic, team-owned dashboard integration and submission checks before claiming full capstone acceptance.
+Overall: core engineering acceptance supported. Complete binary delivery publication, team-owned dashboard integration and submission checks before claiming full capstone acceptance.

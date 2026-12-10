@@ -24,4 +24,4 @@ Owner supplied verification.log and notebook_verification.json. Windows x64 / Py
 Owner supplied dashboard_verification.json. All nine page tests passed: Overview, Data Quality, Sales Trends, Store Analytics, Promotions & Holidays, SQL Explorer, Model Evaluation, Forecasting, System Health. Official open/closed live forecasts, closed what-if, SQL execution and database health passed. Dashboard code is deliberately not included in this repository; this result does not certify the official team dashboard. Manual usability, visual review and page timing were not independently evidenced.
 
 ## Remaining
-Final presentation, infographic, final publication and official team dashboard acceptance. Do not claim official test accuracy or on-time submission. No model retraining required for documentation.
+Final presentation and infographic prepared; binary delivery publication, final main publication and official team dashboard acceptance remain separate checks. Do not claim official test accuracy or on-time submission. No model retraining required for documentation.

@@ -92,6 +92,6 @@ Future work: rolling-origin backtesting, prediction intervals, additional actual
 
 ### 7. Delivery status and references
 
-Core engineering is verified. Final slides/16:9 infographic and main publication are pending; official dashboard delivery belongs to the team. The documented December 4, 2026 planned deadline has passed; no on-time submission claim is made. Kaggle access and redistribution terms must be confirmed before external sharing.
+Core engineering is verified. Final slides and 16:9 infographic are prepared; binary delivery publication and main publication are pending; official dashboard delivery belongs to the team. The documented December 4, 2026 planned deadline has passed; no on-time submission claim is made. Kaggle access and redistribution terms must be confirmed before external sharing.
 
 References: [Rossmann competition data](https://www.kaggle.com/competitions/rossmann-store-sales/data); repository Project_Documentation.pdf, [A1 data engineering](A1_data_engineering.md), [A2 analytics](A2_business_analytics.md), [A3 modeling](A3_machine_learning.md), [local verification](CENTRAL_LOCAL_VERIFICATION.md), [final preparation verification](CENTRAL_FINAL_PREPARATION.md), [criteria matrix](../CRITERIA_MATRIX.md).
